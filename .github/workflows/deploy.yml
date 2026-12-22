@@ -24,6 +24,7 @@ jobs:
         uses: crazy-max/ghaction-github-pages@v4
         with:
           build_dir: out
+          jekyll: false
           fqdn: youngblood.dev
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
